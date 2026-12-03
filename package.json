@@ -9,7 +9,7 @@
     "validate": "node scripts/validate.js"
   },
   "devDependencies": {
-    "@lumine-code/season": "github:lumine-code/season#3a20ad180036c2613daf5cfb0e71996c1942b13d",
+    "@lumine-code/season": "github:lumine-code/season#4d0a4d5d4f2e25b68140718465229a08f5c83a44",
     "jsonc-parser": "^3.3.1",
     "semver": "^7.8.6"
   },
