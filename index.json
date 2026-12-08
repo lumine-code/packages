@@ -938,14 +938,14 @@
   },
   {
     "source": "lumine-code/deprecation-cop",
-    "resolvedSha": "8a24cd5d0715b1233d418d7666fd4915a22c7ab6",
+    "resolvedSha": "0f48e878415b213d07819b9f31fc36a4171caac4",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "8a24cd5d0715b1233d418d7666fd4915a22c7ab6",
+      "headSha": "0f48e878415b213d07819b9f31fc36a4171caac4",
       "latestStable": null,
       "tags": []
     },
@@ -1006,14 +1006,14 @@
   },
   {
     "source": "lumine-code/diagnostics",
-    "resolvedSha": "bf6e124299ce41309adde30e88ef7f5da4e615fb",
+    "resolvedSha": "b39607069679b2495a87ed9cab2627486d936855",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "bf6e124299ce41309adde30e88ef7f5da4e615fb",
+      "headSha": "b39607069679b2495a87ed9cab2627486d936855",
       "latestStable": null,
       "tags": []
     },
@@ -1886,14 +1886,14 @@
   },
   {
     "source": "lumine-code/ide",
-    "resolvedSha": "ea1a605e7566e16c758112db8b04f0126dca6c8f",
+    "resolvedSha": "e90e4d7541ec496ea6ec80eee281a724756ff657",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "ea1a605e7566e16c758112db8b04f0126dca6c8f",
+      "headSha": "e90e4d7541ec496ea6ec80eee281a724756ff657",
       "latestStable": null,
       "tags": []
     },
@@ -3463,14 +3463,14 @@
   },
   {
     "source": "lumine-code/jupyter-repl",
-    "resolvedSha": "5a7b161544e4b5b39e006d2945f6055d71a8d4be",
+    "resolvedSha": "6c1a4a622e5ae88f54dd25d5120de342b6861dd5",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "5a7b161544e4b5b39e006d2945f6055d71a8d4be",
+      "headSha": "6c1a4a622e5ae88f54dd25d5120de342b6861dd5",
       "latestStable": null,
       "tags": []
     },
@@ -6135,14 +6135,14 @@
   },
   {
     "source": "lumine-code/language-typescript",
-    "resolvedSha": "6a862df8d634d24403bff51987e43eef2e1fabc3",
+    "resolvedSha": "5d4169469947905867a87b5151bce73e67f4cc70",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "6a862df8d634d24403bff51987e43eef2e1fabc3",
+      "headSha": "5d4169469947905867a87b5151bce73e67f4cc70",
       "latestStable": null,
       "tags": []
     },
@@ -6485,14 +6485,14 @@
   },
   {
     "source": "lumine-code/linter",
-    "resolvedSha": "ca6e9b8d3a99f1919ef6a50feeb65eb49a044e72",
+    "resolvedSha": "a361add3c691885e6aa6e9e37c7f89f3364fc725",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "ca6e9b8d3a99f1919ef6a50feeb65eb49a044e72",
+      "headSha": "a361add3c691885e6aa6e9e37c7f89f3364fc725",
       "latestStable": null,
       "tags": []
     },
@@ -6659,14 +6659,14 @@
   },
   {
     "source": "lumine-code/markdown-preview",
-    "resolvedSha": "a96287588a82aae6b3094223fea82ed74cb63de4",
+    "resolvedSha": "d8d30d71263c2a72ed8b0e59a9a1ab8460c203d2",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "a96287588a82aae6b3094223fea82ed74cb63de4",
+      "headSha": "d8d30d71263c2a72ed8b0e59a9a1ab8460c203d2",
       "latestStable": null,
       "tags": []
     },
@@ -7562,14 +7562,14 @@
   },
   {
     "source": "lumine-code/search-panel",
-    "resolvedSha": "d0db4f02735e3539a50a62663753ab1b076e837c",
+    "resolvedSha": "03a837aa771cd003a3e4531cdea48f82eb8ee3e2",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "d0db4f02735e3539a50a62663753ab1b076e837c",
+      "headSha": "03a837aa771cd003a3e4531cdea48f82eb8ee3e2",
       "latestStable": null,
       "tags": []
     },
@@ -7698,14 +7698,14 @@
   },
   {
     "source": "lumine-code/snippets",
-    "resolvedSha": "e488508e5c2dfd5a6da61d94dd5a39d77971b41a",
+    "resolvedSha": "9ee451084955af70230146c02c7c0e6839641d16",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "e488508e5c2dfd5a6da61d94dd5a39d77971b41a",
+      "headSha": "9ee451084955af70230146c02c7c0e6839641d16",
       "latestStable": null,
       "tags": []
     },
@@ -8357,14 +8357,14 @@
   },
   {
     "source": "lumine-code/tree-view",
-    "resolvedSha": "d73629ff0e880698e4d11d1737b1643a188070bd",
+    "resolvedSha": "644b014a5b7f5964e43588d20f453233ec64a73e",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "d73629ff0e880698e4d11d1737b1643a188070bd",
+      "headSha": "644b014a5b7f5964e43588d20f453233ec64a73e",
       "latestStable": null,
       "tags": []
     },
