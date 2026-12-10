@@ -2487,14 +2487,14 @@
   },
   {
     "source": "lumine-code/ide-powershell",
-    "resolvedSha": "348d5af4967336b4d90b4f4ae6221a487b7ba471",
+    "resolvedSha": "dc94df45efad03661044373f6a52f65986b9233b",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "348d5af4967336b4d90b4f4ae6221a487b7ba471",
+      "headSha": "dc94df45efad03661044373f6a52f65986b9233b",
       "latestStable": null,
       "tags": []
     },
@@ -2663,14 +2663,14 @@
   },
   {
     "source": "lumine-code/ide-rust",
-    "resolvedSha": "967dc4225eb3c1cf3d31817b787dd4a347eb18d1",
+    "resolvedSha": "4bc5f1367f892dfe48b0e5dd953f2cbeba0f5707",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "967dc4225eb3c1cf3d31817b787dd4a347eb18d1",
+      "headSha": "4bc5f1367f892dfe48b0e5dd953f2cbeba0f5707",
       "latestStable": null,
       "tags": []
     },
@@ -2767,14 +2767,14 @@
   },
   {
     "source": "lumine-code/ide-swift",
-    "resolvedSha": "22ebe10caab87c6996bd5de52e47098446b3c8a3",
+    "resolvedSha": "1239100c40e9ee518e1413b001578fff96037703",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "22ebe10caab87c6996bd5de52e47098446b3c8a3",
+      "headSha": "1239100c40e9ee518e1413b001578fff96037703",
       "latestStable": null,
       "tags": []
     },
@@ -2870,14 +2870,14 @@
   },
   {
     "source": "lumine-code/ide-tombi",
-    "resolvedSha": "3be8d23ce8578f45d1081dd72387ddf36de868dc",
+    "resolvedSha": "b16bc948a36eb93107a265ba02a63fbd68959095",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "3be8d23ce8578f45d1081dd72387ddf36de868dc",
+      "headSha": "b16bc948a36eb93107a265ba02a63fbd68959095",
       "latestStable": null,
       "tags": []
     },
