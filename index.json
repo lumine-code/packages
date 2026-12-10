@@ -558,14 +558,14 @@
   },
   {
     "source": "lumine-code/tasks",
-    "resolvedSha": "7f7dd1cc5e9ed8f3b9c7b3cd90db3d6c05773349",
+    "resolvedSha": "f55fd89419858de4ba735401c2689531f91b2f98",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "7f7dd1cc5e9ed8f3b9c7b3cd90db3d6c05773349",
+      "headSha": "f55fd89419858de4ba735401c2689531f91b2f98",
       "latestStable": null,
       "tags": []
     },
@@ -660,14 +660,14 @@
   },
   {
     "source": "lumine-code/code-format",
-    "resolvedSha": "38f399cfda8d0c32396bb62356758eca70cee0ea",
+    "resolvedSha": "c59cc48d6e49921ad31440e4956929a630926c5e",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "38f399cfda8d0c32396bb62356758eca70cee0ea",
+      "headSha": "c59cc48d6e49921ad31440e4956929a630926c5e",
       "latestStable": null,
       "tags": []
     },
@@ -6346,14 +6346,14 @@
   },
   {
     "source": "lumine-code/latex-tools",
-    "resolvedSha": "ee64ebd13ae6f089cc7c44e4258925fa19818a81",
+    "resolvedSha": "e1ebda736c1e5a5fa172443c51d8367a3b3ef656",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "ee64ebd13ae6f089cc7c44e4258925fa19818a81",
+      "headSha": "e1ebda736c1e5a5fa172443c51d8367a3b3ef656",
       "latestStable": null,
       "tags": []
     },
@@ -8425,14 +8425,14 @@
   },
   {
     "source": "lumine-code/typst-tools",
-    "resolvedSha": "05cc3768e2f393bab3ede0d0dd157d04b4fb4d73",
+    "resolvedSha": "55881b6afd41d3ff03ac65c821d91cddec16836d",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "05cc3768e2f393bab3ede0d0dd157d04b4fb4d73",
+      "headSha": "55881b6afd41d3ff03ac65c821d91cddec16836d",
       "latestStable": null,
       "tags": []
     },
