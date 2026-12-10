@@ -695,14 +695,14 @@
   },
   {
     "source": "lumine-code/code-lens",
-    "resolvedSha": "fbbe9f8b073fc4f4bb8a55b57d3f0e1c703c861a",
+    "resolvedSha": "12c40a00a74721d0f01ae0ac373130c6404caa4b",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "fbbe9f8b073fc4f4bb8a55b57d3f0e1c703c861a",
+      "headSha": "12c40a00a74721d0f01ae0ac373130c6404caa4b",
       "latestStable": null,
       "tags": []
     },
@@ -1317,14 +1317,14 @@
   },
   {
     "source": "lumine-code/fuzzy-files",
-    "resolvedSha": "6242765e610e5c7a0744b09bfa473c5752ecae87",
+    "resolvedSha": "f1161d7c8af944f635bd8b09b7bd5739d8b12ecb",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "6242765e610e5c7a0744b09bfa473c5752ecae87",
+      "headSha": "f1161d7c8af944f635bd8b09b7bd5739d8b12ecb",
       "latestStable": null,
       "tags": []
     },
@@ -1816,14 +1816,14 @@
   },
   {
     "source": "lumine-code/hover",
-    "resolvedSha": "7b8643c3dda2199971c766cec52d2d25a7c658d7",
+    "resolvedSha": "f654e986e14a9e30f09e85ab8ab9b1ee0b37bec4",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "7b8643c3dda2199971c766cec52d2d25a7c658d7",
+      "headSha": "f654e986e14a9e30f09e85ab8ab9b1ee0b37bec4",
       "latestStable": null,
       "tags": []
     },
@@ -3046,14 +3046,14 @@
   },
   {
     "source": "lumine-code/image-editor",
-    "resolvedSha": "b3291447f42e7cf3f3a0fcbed48ee7d196d3d0e3",
+    "resolvedSha": "5837046a874507cd7b9453e653979fe6bca492bf",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "b3291447f42e7cf3f3a0fcbed48ee7d196d3d0e3",
+      "headSha": "5837046a874507cd7b9453e653979fe6bca492bf",
       "latestStable": null,
       "tags": []
     },
@@ -3082,14 +3082,14 @@
   },
   {
     "source": "lumine-code/image-paste",
-    "resolvedSha": "d71d70366c7c1b9e31b08c2bce333698edfdc62e",
+    "resolvedSha": "eb477f3220a8877ccfc2da34d479d679f8f7419b",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "d71d70366c7c1b9e31b08c2bce333698edfdc62e",
+      "headSha": "eb477f3220a8877ccfc2da34d479d679f8f7419b",
       "latestStable": null,
       "tags": []
     },
@@ -3184,14 +3184,14 @@
   },
   {
     "source": "lumine-code/inlay-hints",
-    "resolvedSha": "61a73e03cd4956471d79841320af34a554bbcafc",
+    "resolvedSha": "de648982410645927c72b2b09f001f226239df80",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "61a73e03cd4956471d79841320af34a554bbcafc",
+      "headSha": "de648982410645927c72b2b09f001f226239df80",
       "latestStable": null,
       "tags": []
     },
@@ -3286,14 +3286,14 @@
   },
   {
     "source": "lumine-code/jupyter-cells",
-    "resolvedSha": "be2251792ccee790ba161756d6ab0071634baab4",
+    "resolvedSha": "22c79730cfd08bac99b82a96f1325f2f406ad4e0",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "be2251792ccee790ba161756d6ab0071634baab4",
+      "headSha": "22c79730cfd08bac99b82a96f1325f2f406ad4e0",
       "latestStable": null,
       "tags": []
     },
@@ -3320,14 +3320,14 @@
   },
   {
     "source": "lumine-code/jupyter-explorer",
-    "resolvedSha": "f4fbf89e8541fefa45c26929e0f8139d390f55cb",
+    "resolvedSha": "9176312f924add5723c9934a5a95ec72cb7b0f89",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "f4fbf89e8541fefa45c26929e0f8139d390f55cb",
+      "headSha": "9176312f924add5723c9934a5a95ec72cb7b0f89",
       "latestStable": null,
       "tags": []
     },
@@ -3500,14 +3500,14 @@
   },
   {
     "source": "lumine-code/jupyter-variables",
-    "resolvedSha": "1b79490b20183a3c7c1b23e265034e301dd479d2",
+    "resolvedSha": "c50393d14e852ea214a3d8790141b22c5e6cd03b",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "1b79490b20183a3c7c1b23e265034e301dd479d2",
+      "headSha": "c50393d14e852ea214a3d8790141b22c5e6cd03b",
       "latestStable": null,
       "tags": []
     },
@@ -3537,14 +3537,14 @@
   },
   {
     "source": "lumine-code/jupyter-view",
-    "resolvedSha": "664b90e983a88e6f19fff5dc732f27fb2e2068d3",
+    "resolvedSha": "b98f078b0a309cea56d3fa9a329eff8c4ea60d84",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "664b90e983a88e6f19fff5dc732f27fb2e2068d3",
+      "headSha": "b98f078b0a309cea56d3fa9a329eff8c4ea60d84",
       "latestStable": null,
       "tags": []
     },
@@ -7596,14 +7596,14 @@
   },
   {
     "source": "lumine-code/semantic-tokens",
-    "resolvedSha": "44fabe6093334d055bfeb170ab7fda5d8af91342",
+    "resolvedSha": "684322cd289eb5d89cc0b02c20517c957d71b27e",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "44fabe6093334d055bfeb170ab7fda5d8af91342",
+      "headSha": "684322cd289eb5d89cc0b02c20517c957d71b27e",
       "latestStable": null,
       "tags": []
     },
@@ -8045,14 +8045,14 @@
   },
   {
     "source": "lumine-code/table-editor",
-    "resolvedSha": "2bb99c87e57432df91e345fba317ff8973ba5098",
+    "resolvedSha": "70d89f867489112931d36f75f86d2cafac77f85a",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "2bb99c87e57432df91e345fba317ff8973ba5098",
+      "headSha": "70d89f867489112931d36f75f86d2cafac77f85a",
       "latestStable": null,
       "tags": []
     },
