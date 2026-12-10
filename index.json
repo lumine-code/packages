@@ -695,14 +695,14 @@
   },
   {
     "source": "lumine-code/code-lens",
-    "resolvedSha": "51c540c2e90b7472119707ded3ce154c15754194",
+    "resolvedSha": "fbbe9f8b073fc4f4bb8a55b57d3f0e1c703c861a",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "51c540c2e90b7472119707ded3ce154c15754194",
+      "headSha": "fbbe9f8b073fc4f4bb8a55b57d3f0e1c703c861a",
       "latestStable": null,
       "tags": []
     },
@@ -3184,14 +3184,14 @@
   },
   {
     "source": "lumine-code/inlay-hints",
-    "resolvedSha": "989821690abfbbc3df953dff513191529e18b340",
+    "resolvedSha": "61a73e03cd4956471d79841320af34a554bbcafc",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "989821690abfbbc3df953dff513191529e18b340",
+      "headSha": "61a73e03cd4956471d79841320af34a554bbcafc",
       "latestStable": null,
       "tags": []
     },
@@ -7596,14 +7596,14 @@
   },
   {
     "source": "lumine-code/semantic-tokens",
-    "resolvedSha": "36a70e2eb4c234cefd65c11384379866f89c57b2",
+    "resolvedSha": "44fabe6093334d055bfeb170ab7fda5d8af91342",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "36a70e2eb4c234cefd65c11384379866f89c57b2",
+      "headSha": "44fabe6093334d055bfeb170ab7fda5d8af91342",
       "latestStable": null,
       "tags": []
     },
