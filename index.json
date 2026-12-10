@@ -69,14 +69,14 @@
   },
   {
     "source": "lumine-code/about",
-    "resolvedSha": "f0264c73833c976ab56bb9b69f4f7c2bc76c459c",
+    "resolvedSha": "58721c9f3b6c7a01b77aff732e5719f170d20006",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "f0264c73833c976ab56bb9b69f4f7c2bc76c459c",
+      "headSha": "58721c9f3b6c7a01b77aff732e5719f170d20006",
       "latestStable": null,
       "tags": []
     },
@@ -836,14 +836,14 @@
   },
   {
     "source": "lumine-code/command-palette",
-    "resolvedSha": "a6825b2ae462c24e16fbf9a996eb6d6b22917838",
+    "resolvedSha": "43345846ed0fafd3e40a63dac84f7879d984417d",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "a6825b2ae462c24e16fbf9a996eb6d6b22917838",
+      "headSha": "43345846ed0fafd3e40a63dac84f7879d984417d",
       "latestStable": null,
       "tags": []
     },
@@ -1816,14 +1816,14 @@
   },
   {
     "source": "lumine-code/hover",
-    "resolvedSha": "8274555244c8a82fb88144c37d46754dcbb56231",
+    "resolvedSha": "336cae9fb53d663ec43b488e8a9f9bc27668f1d2",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "8274555244c8a82fb88144c37d46754dcbb56231",
+      "headSha": "336cae9fb53d663ec43b488e8a9f9bc27668f1d2",
       "latestStable": null,
       "tags": []
     },
@@ -1886,14 +1886,14 @@
   },
   {
     "source": "lumine-code/ide",
-    "resolvedSha": "e00497e52878edb96cc597bc44e73a4aeac4047d",
+    "resolvedSha": "048566d4c060e31dbeeecec89ce9cf1357f42aac",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "e00497e52878edb96cc597bc44e73a4aeac4047d",
+      "headSha": "048566d4c060e31dbeeecec89ce9cf1357f42aac",
       "latestStable": null,
       "tags": []
     },
@@ -6485,14 +6485,14 @@
   },
   {
     "source": "lumine-code/linter",
-    "resolvedSha": "6b15eee8b26ec13f60f0dc81b0562b22341a1d03",
+    "resolvedSha": "d74920d8007b58a833a04360d4afff65396f86d9",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "6b15eee8b26ec13f60f0dc81b0562b22341a1d03",
+      "headSha": "d74920d8007b58a833a04360d4afff65396f86d9",
       "latestStable": null,
       "tags": []
     },
@@ -6625,14 +6625,14 @@
   },
   {
     "source": "lumine-code/lumine-updater",
-    "resolvedSha": "b85b53700cfe360a720207013724db0dee21c9bb",
+    "resolvedSha": "b7c071f1a381bfc21b7c590e2831051490fb3ec7",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "b85b53700cfe360a720207013724db0dee21c9bb",
+      "headSha": "b7c071f1a381bfc21b7c590e2831051490fb3ec7",
       "latestStable": null,
       "tags": []
     },
@@ -7112,14 +7112,14 @@
   },
   {
     "source": "lumine-code/open-repository",
-    "resolvedSha": "e5fb0d4354d9d218c3637ab77d7a1c630d32820c",
+    "resolvedSha": "9b30ab9a9a29477923ae20f70f04e56f877b5c06",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "e5fb0d4354d9d218c3637ab77d7a1c630d32820c",
+      "headSha": "9b30ab9a9a29477923ae20f70f04e56f877b5c06",
       "latestStable": null,
       "tags": []
     },
@@ -7562,14 +7562,14 @@
   },
   {
     "source": "lumine-code/search-panel",
-    "resolvedSha": "99639a86cfb4a4e51c2c1b373e2c1d31d64fd408",
+    "resolvedSha": "80b42ececaa47094bd5ecaa5c109fc881483b73b",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "99639a86cfb4a4e51c2c1b373e2c1d31d64fd408",
+      "headSha": "80b42ececaa47094bd5ecaa5c109fc881483b73b",
       "latestStable": null,
       "tags": []
     },
@@ -8080,14 +8080,14 @@
   },
   {
     "source": "lumine-code/tabs",
-    "resolvedSha": "026bda306d3c9dc05ee1cb5015c668e0969fd259",
+    "resolvedSha": "9a022e29e4a4274c565950a6d198d459b8ac49f7",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "026bda306d3c9dc05ee1cb5015c668e0969fd259",
+      "headSha": "9a022e29e4a4274c565950a6d198d459b8ac49f7",
       "latestStable": null,
       "tags": []
     },
@@ -8186,14 +8186,14 @@
   },
   {
     "source": "lumine-code/terminal-spawn",
-    "resolvedSha": "db02dc8ceb2ce6d5561524646167857748d056e1",
+    "resolvedSha": "dd866dfc4081ea9687044494242f06c096e4783b",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "db02dc8ceb2ce6d5561524646167857748d056e1",
+      "headSha": "dd866dfc4081ea9687044494242f06c096e4783b",
       "latestStable": null,
       "tags": []
     },
@@ -8357,14 +8357,14 @@
   },
   {
     "source": "lumine-code/tree-view",
-    "resolvedSha": "e4acb9fb2be6513543ca1ea019dfc1071a25b147",
+    "resolvedSha": "a7bd49e7e79b2bf5ec9c0f8d8a190e90e7aa10df",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "e4acb9fb2be6513543ca1ea019dfc1071a25b147",
+      "headSha": "a7bd49e7e79b2bf5ec9c0f8d8a190e90e7aa10df",
       "latestStable": null,
       "tags": []
     },
@@ -8391,14 +8391,14 @@
   },
   {
     "source": "lumine-code/tree-view-favourite",
-    "resolvedSha": "3900c23e6782438388fb60c3a5172ca8decf36d7",
+    "resolvedSha": "61d2f2268ff3b23fb8c7c367407c14a263c79b98",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "3900c23e6782438388fb60c3a5172ca8decf36d7",
+      "headSha": "61d2f2268ff3b23fb8c7c367407c14a263c79b98",
       "latestStable": null,
       "tags": []
     },
