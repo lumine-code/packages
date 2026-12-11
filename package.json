@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "refresh": "node scripts/refresh.js",
+    "report:pins": "node scripts/report-pins.js",
     "test": "node --test scripts/test/*.test.js",
     "validate": "node scripts/validate.js"
   },

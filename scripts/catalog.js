@@ -730,6 +730,12 @@ function validateCatalog(entries) {
   return entries;
 }
 
+function parseCatalog(body) {
+  if (Buffer.byteLength(body) > MAX_CATALOG_BYTES)
+    throw new Error("index.json is too large.");
+  return validateCatalog(JSON.parse(body));
+}
+
 function createSnapshot({ source, refOutput, manifest, featured = false }) {
   const parsed = assertSafePackageSource(source);
   const requestedTags =
@@ -782,6 +788,7 @@ module.exports = {
   createSnapshot,
   isPrivateAddress,
   normalizeRepositoryOrigin,
+  parseCatalog,
   parsePackageSource,
   parseRemoteRefs,
   reduceMetadata,

@@ -55,6 +55,8 @@ A snapshot has this shape:
 
 `npm run validate` checks source safety, origin uniqueness, snapshot fields, ref and SHA coherence, metadata, deterministic tag order, and the catalog size limits. `npm test` exercises both the mixed schema and scraper behavior.
 
+Run `npm run --silent report:pins -- ../lumine/package.json` to compare the bundled Git pins in a specific Core revision with this catalog's selected SHAs. The command reads the adjacent npm v3 lockfile for the `engines.lumine` marker and verifies that the bundled origins and SHAs match the manifest pins. The JSON report lists differences for review, source-only entries with no `resolvedSha` yet, and missing registrations. Catalog-only entries contribute to `catalogOnlyCount`. The command needs no installation of Core dependencies or network access.
+
 ## Package specs
 
 Running each package's spec suite lives in `lumine-code/ci-status`, which sweeps the whole organization rather than this catalog. It is kept out of here on purpose: whether a package's specs pass is a fact about that package's repository, not about this one, so it must not mark this repository's commits red — and it could not be cleared from them either, since this catalog's `master` moves only when the catalog itself changes.

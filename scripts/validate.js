@@ -2,16 +2,12 @@
 
 const fs = require("fs");
 const path = require("path");
-const { MAX_CATALOG_BYTES, validateCatalog } = require("./catalog");
+const { parseCatalog } = require("./catalog");
 
 const indexPath = path.join(__dirname, "..", "index.json");
 
 function main() {
-  const body = fs.readFileSync(indexPath, "utf8");
-  if (Buffer.byteLength(body) > MAX_CATALOG_BYTES)
-    throw new Error("index.json is too large.");
-  const entries = JSON.parse(body);
-  validateCatalog(entries);
+  const entries = parseCatalog(fs.readFileSync(indexPath, "utf8"));
   process.stdout.write(`Validated ${entries.length} catalog entries.\n`);
 }
 
