@@ -558,14 +558,14 @@
   },
   {
     "source": "lumine-code/tasks",
-    "resolvedSha": "4b1abe7d929fd1f1cb4d64bea18e9bb4f1daa0bc",
+    "resolvedSha": "4b097de1f68645a7724615f4662992e7528c729e",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "4b1abe7d929fd1f1cb4d64bea18e9bb4f1daa0bc",
+      "headSha": "4b097de1f68645a7724615f4662992e7528c729e",
       "latestStable": null,
       "tags": []
     },
@@ -836,14 +836,14 @@
   },
   {
     "source": "lumine-code/command-palette",
-    "resolvedSha": "0c9c32ba3c7c2e70adffa16283912e90f0ed7ce8",
+    "resolvedSha": "2569546f826275120f8bd828705c95e525f11a77",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "0c9c32ba3c7c2e70adffa16283912e90f0ed7ce8",
+      "headSha": "2569546f826275120f8bd828705c95e525f11a77",
       "latestStable": null,
       "tags": []
     },
@@ -1214,14 +1214,14 @@
   },
   {
     "source": "lumine-code/find-references",
-    "resolvedSha": "8bc4f65b109f853b1e97c8ca8c5b99bf8add87cc",
+    "resolvedSha": "e249cf6d74f21b6c13cb438ca0f2d464c84fe626",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "8bc4f65b109f853b1e97c8ca8c5b99bf8add87cc",
+      "headSha": "e249cf6d74f21b6c13cb438ca0f2d464c84fe626",
       "latestStable": null,
       "tags": []
     },
@@ -1746,14 +1746,14 @@
   },
   {
     "source": "lumine-code/hierarchy-view",
-    "resolvedSha": "92ff335112e41412338db0df80a93596b8cceada",
+    "resolvedSha": "6de050002f59f552bfcd060cf6a313ed37f82141",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "92ff335112e41412338db0df80a93596b8cceada",
+      "headSha": "6de050002f59f552bfcd060cf6a313ed37f82141",
       "latestStable": null,
       "tags": []
     },
@@ -1886,14 +1886,14 @@
   },
   {
     "source": "lumine-code/ide",
-    "resolvedSha": "a2b1414470e042461da305bf23b6864ccccd055b",
+    "resolvedSha": "2b0a6ff273ea10b70ee0c6a1a5d33a29de10880b",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "a2b1414470e042461da305bf23b6864ccccd055b",
+      "headSha": "2b0a6ff273ea10b70ee0c6a1a5d33a29de10880b",
       "latestStable": null,
       "tags": []
     },
@@ -3463,14 +3463,14 @@
   },
   {
     "source": "lumine-code/jupyter-repl",
-    "resolvedSha": "847ef84fdaf711a1d1dfb1de2d915d58d68837b9",
+    "resolvedSha": "869d1c0f1bb27c7ebbb9a4cdf5be84fa95df358d",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "847ef84fdaf711a1d1dfb1de2d915d58d68837b9",
+      "headSha": "869d1c0f1bb27c7ebbb9a4cdf5be84fa95df358d",
       "latestStable": null,
       "tags": []
     },
@@ -3500,14 +3500,14 @@
   },
   {
     "source": "lumine-code/jupyter-variables",
-    "resolvedSha": "156896c1efcc62fb5a1a28c46e1c6fec0b204d17",
+    "resolvedSha": "fa2dd1630a5958d1d6f438ba787cd7f7fa1add71",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "156896c1efcc62fb5a1a28c46e1c6fec0b204d17",
+      "headSha": "fa2dd1630a5958d1d6f438ba787cd7f7fa1add71",
       "latestStable": null,
       "tags": []
     },
@@ -6764,14 +6764,14 @@
   },
   {
     "source": "lumine-code/minimap",
-    "resolvedSha": "26bb04025407723093fca1fda20f806d1376a506",
+    "resolvedSha": "ea0e104ecc394746ee6a27ac53b63bb6666e9d98",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "26bb04025407723093fca1fda20f806d1376a506",
+      "headSha": "ea0e104ecc394746ee6a27ac53b63bb6666e9d98",
       "latestStable": null,
       "tags": []
     },
@@ -7147,14 +7147,14 @@
   },
   {
     "source": "lumine-code/outline-view",
-    "resolvedSha": "edbf41d9126439903ecefc2cfa4437fc84cc879e",
+    "resolvedSha": "03f394870f242f5d4b0a10719dc8b14de2d7d939",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "edbf41d9126439903ecefc2cfa4437fc84cc879e",
+      "headSha": "03f394870f242f5d4b0a10719dc8b14de2d7d939",
       "latestStable": null,
       "tags": []
     },
@@ -7974,14 +7974,14 @@
   },
   {
     "source": "lumine-code/symbol",
-    "resolvedSha": "bc77ce8eb0ac3f48ddb12e42c5b5d6f6298b7fd2",
+    "resolvedSha": "f0713ee23036c64717b9098a9661c4f5da202c2a",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "bc77ce8eb0ac3f48ddb12e42c5b5d6f6298b7fd2",
+      "headSha": "f0713ee23036c64717b9098a9661c4f5da202c2a",
       "latestStable": null,
       "tags": []
     },
@@ -8147,14 +8147,14 @@
   },
   {
     "source": "lumine-code/terminal",
-    "resolvedSha": "dc56e349d5345432176b0ccba0f8113ce1dcb88d",
+    "resolvedSha": "5d169bda64aec741b058be6df6ca74ca2fb7291b",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "dc56e349d5345432176b0ccba0f8113ce1dcb88d",
+      "headSha": "5d169bda64aec741b058be6df6ca74ca2fb7291b",
       "latestStable": null,
       "tags": []
     },
@@ -8425,14 +8425,14 @@
   },
   {
     "source": "lumine-code/typst-tools",
-    "resolvedSha": "9554fd0bb6988723c4df271e0aef338401489e80",
+    "resolvedSha": "1d99b7b8c8183e4add2a5b35eff284f68e370b0f",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "9554fd0bb6988723c4df271e0aef338401489e80",
+      "headSha": "1d99b7b8c8183e4add2a5b35eff284f68e370b0f",
       "latestStable": null,
       "tags": []
     },
