@@ -353,14 +353,14 @@
   },
   {
     "source": "lumine-code/autosave",
-    "resolvedSha": "700e8a312ebcd722a82858d6431f62c01166ada2",
+    "resolvedSha": "64ae59ff635471f650b3b476e8649d491743569a",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "700e8a312ebcd722a82858d6431f62c01166ada2",
+      "headSha": "64ae59ff635471f650b3b476e8649d491743569a",
       "latestStable": null,
       "tags": []
     },
@@ -3537,14 +3537,14 @@
   },
   {
     "source": "lumine-code/jupyter-view",
-    "resolvedSha": "73d465a24bb059605a2f5ccf773d504a19c760bc",
+    "resolvedSha": "c34a593499236f95e93871e79568213dc1474f5f",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "73d465a24bb059605a2f5ccf773d504a19c760bc",
+      "headSha": "c34a593499236f95e93871e79568213dc1474f5f",
       "latestStable": null,
       "tags": []
     },
