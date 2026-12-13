@@ -2733,14 +2733,14 @@
   },
   {
     "source": "lumine-code/ide-sofistik~master",
-    "resolvedSha": "133b03b0a45539a7b2e9894f9a67bb07c1bb6c47",
+    "resolvedSha": "8b83a4a353f108af69d32f064a43d12a5a7b9bed",
     "selectedRef": {
       "type": "branch",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "133b03b0a45539a7b2e9894f9a67bb07c1bb6c47",
+      "headSha": "8b83a4a353f108af69d32f064a43d12a5a7b9bed",
       "latestStable": null,
       "tags": []
     },
@@ -5791,14 +5791,14 @@
   },
   {
     "source": "lumine-code/language-sofistik",
-    "resolvedSha": "f90f66ee2d92424e2eba6bc5430d76dd78673540",
+    "resolvedSha": "5c368ec1b658712333d7cee42704d8be5a0e4ca3",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "f90f66ee2d92424e2eba6bc5430d76dd78673540",
+      "headSha": "5c368ec1b658712333d7cee42704d8be5a0e4ca3",
       "latestStable": null,
       "tags": []
     },
@@ -7732,14 +7732,14 @@
   },
   {
     "source": "lumine-code/sofistik-tools",
-    "resolvedSha": "dcd37fcd0b77cf1f927584ff2d65632c9b2ab33b",
+    "resolvedSha": "e3ac32462b42dafc5062ceb045330ebe0c082ded",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "dcd37fcd0b77cf1f927584ff2d65632c9b2ab33b",
+      "headSha": "e3ac32462b42dafc5062ceb045330ebe0c082ded",
       "latestStable": null,
       "tags": []
     },
