@@ -1710,14 +1710,14 @@
   },
   {
     "source": "lumine-code/graviss-sofistik",
-    "resolvedSha": "cfadeb7e440749b30dd16299896cfb152f537d18",
+    "resolvedSha": "f46c721a0e6a537ef62b7a77cce0bd8165446555",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "cfadeb7e440749b30dd16299896cfb152f537d18",
+      "headSha": "f46c721a0e6a537ef62b7a77cce0bd8165446555",
       "latestStable": null,
       "tags": []
     },
@@ -2733,14 +2733,14 @@
   },
   {
     "source": "lumine-code/ide-sofistik~master",
-    "resolvedSha": "2f4dc5de8a74e6c1f12d0a6c6194e007b6c7cf32",
+    "resolvedSha": "133b03b0a45539a7b2e9894f9a67bb07c1bb6c47",
     "selectedRef": {
       "type": "branch",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "2f4dc5de8a74e6c1f12d0a6c6194e007b6c7cf32",
+      "headSha": "133b03b0a45539a7b2e9894f9a67bb07c1bb6c47",
       "latestStable": null,
       "tags": []
     },
@@ -5791,14 +5791,14 @@
   },
   {
     "source": "lumine-code/language-sofistik",
-    "resolvedSha": "6745e61402bf14b690081033851dd9c05f1306c2",
+    "resolvedSha": "30f8e71337ad415fe882bbd0723d873c5960d803",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "6745e61402bf14b690081033851dd9c05f1306c2",
+      "headSha": "30f8e71337ad415fe882bbd0723d873c5960d803",
       "latestStable": null,
       "tags": []
     },
@@ -7732,14 +7732,14 @@
   },
   {
     "source": "lumine-code/sofistik-tools",
-    "resolvedSha": "e5bb8b75f5db6a189053a6f0a9aa14a0addc54e2",
+    "resolvedSha": "87b35c4f1c868a30d2bc376ac8fd9fe9ec0a0502",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "e5bb8b75f5db6a189053a6f0a9aa14a0addc54e2",
+      "headSha": "87b35c4f1c868a30d2bc376ac8fd9fe9ec0a0502",
       "latestStable": null,
       "tags": []
     },
