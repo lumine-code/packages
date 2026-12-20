@@ -2628,14 +2628,14 @@
   },
   {
     "source": "lumine-code/ide-ruff",
-    "resolvedSha": "87b43c6a6faf4b4cb0325e8b9f6923fb931dcd82",
+    "resolvedSha": "ad8e884d661166b1b723baba7dfc8ef4fb2ef52d",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "87b43c6a6faf4b4cb0325e8b9f6923fb931dcd82",
+      "headSha": "ad8e884d661166b1b723baba7dfc8ef4fb2ef52d",
       "latestStable": null,
       "tags": []
     },
@@ -3358,14 +3358,14 @@
   },
   {
     "source": "lumine-code/jupyter-inspector",
-    "resolvedSha": "d40ca8caab8e1dcd48db8f1eab46dd2546c295a6",
+    "resolvedSha": "d1a2c519c933c6ae74d557b2c3fc846b7c7004d0",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "d40ca8caab8e1dcd48db8f1eab46dd2546c295a6",
+      "headSha": "d1a2c519c933c6ae74d557b2c3fc846b7c7004d0",
       "latestStable": null,
       "tags": []
     },
@@ -3500,14 +3500,14 @@
   },
   {
     "source": "lumine-code/jupyter-variables",
-    "resolvedSha": "3d0e7ef40218ba71add0441b3d03ce94c0596c3d",
+    "resolvedSha": "9c4b06a724d6cb4b66e42215478f3c9f174f052e",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "3d0e7ef40218ba71add0441b3d03ce94c0596c3d",
+      "headSha": "9c4b06a724d6cb4b66e42215478f3c9f174f052e",
       "latestStable": null,
       "tags": []
     },
