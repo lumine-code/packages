@@ -1109,6 +1109,41 @@
     }
   },
   {
+    "source": "lumine-code/eml-preview",
+    "resolvedSha": "30d80222d4d4d37948d0fe45ffd00a8edaaa123e",
+    "selectedRef": {
+      "type": "default",
+      "value": "master"
+    },
+    "refs": {
+      "defaultBranch": "master",
+      "headSha": "30d80222d4d4d37948d0fe45ffd00a8edaaa123e",
+      "latestStable": null,
+      "tags": []
+    },
+    "metadata": {
+      "name": "eml-preview",
+      "version": "1.0.0",
+      "description": "Read email messages and open or save their attachments.",
+      "keywords": [
+        "email",
+        "mime",
+        "attachments",
+        "rfc822",
+        "mail"
+      ],
+      "engines": {
+        "lumine": "^1.0.0",
+        "node": ">=24"
+      },
+      "repository": "https://github.com/lumine-code/eml-preview",
+      "license": "MIT",
+      "bugs": {
+        "url": "https://github.com/lumine-code/eml-preview/issues"
+      }
+    }
+  },
+  {
     "source": "lumine-code/encoding-selector",
     "resolvedSha": "9df2fc78c4423cfbba7a38482dfcf859d7d40403",
     "selectedRef": {
@@ -4192,6 +4227,40 @@
       "license": "MIT",
       "bugs": {
         "url": "https://github.com/lumine-code/language-elixir/issues"
+      }
+    }
+  },
+  {
+    "source": "lumine-code/language-eml",
+    "resolvedSha": "9bff3d68a16ee630f64f9e7c0682f1ceb12b5de6",
+    "selectedRef": {
+      "type": "default",
+      "value": "master"
+    },
+    "refs": {
+      "defaultBranch": "master",
+      "headSha": "9bff3d68a16ee630f64f9e7c0682f1ceb12b5de6",
+      "latestStable": null,
+      "tags": []
+    },
+    "metadata": {
+      "name": "language-eml",
+      "version": "1.0.0",
+      "description": "Email message language support.",
+      "keywords": [
+        "email",
+        "mime",
+        "rfc822",
+        "tree-sitter"
+      ],
+      "engines": {
+        "lumine": "^1.0.0",
+        "node": ">=24"
+      },
+      "repository": "https://github.com/lumine-code/language-eml",
+      "license": "MIT",
+      "bugs": {
+        "url": "https://github.com/lumine-code/language-eml/issues"
       }
     }
   },
