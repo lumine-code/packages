@@ -8633,6 +8633,42 @@
     }
   },
   {
+    "source": "lumine-code/web-search",
+    "resolvedSha": "5ef68b76f3d4ff18bd51647906e3f0e7fc421707",
+    "selectedRef": {
+      "type": "default",
+      "value": "master"
+    },
+    "refs": {
+      "defaultBranch": "master",
+      "headSha": "5ef68b76f3d4ff18bd51647906e3f0e7fc421707",
+      "latestStable": null,
+      "tags": []
+    },
+    "metadata": {
+      "name": "web-search",
+      "version": "1.0.0",
+      "description": "Look up selected text with your preferred search engine.",
+      "keywords": [
+        "google",
+        "duckduckgo",
+        "bing",
+        "stackoverflow",
+        "github",
+        "selection",
+        "browser"
+      ],
+      "engines": {
+        "lumine": "^1.0.0"
+      },
+      "repository": "https://github.com/lumine-code/web-search",
+      "license": "MIT",
+      "bugs": {
+        "url": "https://github.com/lumine-code/web-search/issues"
+      }
+    }
+  },
+  {
     "source": "lumine-code/whitespace",
     "resolvedSha": "5a83d1bfb4e4b8b4cfcdd3e8daa2f9e68dd657cb",
     "selectedRef": {
