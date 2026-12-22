@@ -1110,14 +1110,14 @@
   },
   {
     "source": "lumine-code/eml-preview",
-    "resolvedSha": "f77c15593196cc99340757c582f48829fcb655ca",
+    "resolvedSha": "20e43b9e1ba9410377f265b0216378d194ccc009",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "f77c15593196cc99340757c582f48829fcb655ca",
+      "headSha": "20e43b9e1ba9410377f265b0216378d194ccc009",
       "latestStable": null,
       "tags": []
     },
@@ -1140,6 +1140,43 @@
       "license": "MIT",
       "bugs": {
         "url": "https://github.com/lumine-code/eml-preview/issues"
+      }
+    }
+  },
+  {
+    "source": "lumine-code/eml-tools",
+    "resolvedSha": "a9a572a9585610474c5bf2d80dd6970875cea0a5",
+    "selectedRef": {
+      "type": "default",
+      "value": "master"
+    },
+    "refs": {
+      "defaultBranch": "master",
+      "headSha": "a9a572a9585610474c5bf2d80dd6970875cea0a5",
+      "latestStable": null,
+      "tags": []
+    },
+    "metadata": {
+      "name": "eml-tools",
+      "version": "1.0.0",
+      "description": "Analyze email messages and decode MIME content.",
+      "keywords": [
+        "email",
+        "mime",
+        "base64",
+        "quoted-printable",
+        "delivery",
+        "anonymization",
+        "rfc822"
+      ],
+      "engines": {
+        "lumine": "^1.0.0",
+        "node": ">=24"
+      },
+      "repository": "https://github.com/lumine-code/eml-tools",
+      "license": "MIT",
+      "bugs": {
+        "url": "https://github.com/lumine-code/eml-tools/issues"
       }
     }
   },
@@ -4232,14 +4269,14 @@
   },
   {
     "source": "lumine-code/language-eml",
-    "resolvedSha": "9bff3d68a16ee630f64f9e7c0682f1ceb12b5de6",
+    "resolvedSha": "d7c9208ad82c2d6250b82360d8193a6d07d24271",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "9bff3d68a16ee630f64f9e7c0682f1ceb12b5de6",
+      "headSha": "d7c9208ad82c2d6250b82360d8193a6d07d24271",
       "latestStable": null,
       "tags": []
     },
@@ -6728,14 +6765,14 @@
   },
   {
     "source": "lumine-code/markdown-preview",
-    "resolvedSha": "dc609eca35f97f31575527e41f9516f0c534ab3c",
+    "resolvedSha": "765313fae12dc0b79a1c3eca6d9c01347d668454",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "dc609eca35f97f31575527e41f9516f0c534ab3c",
+      "headSha": "765313fae12dc0b79a1c3eca6d9c01347d668454",
       "latestStable": null,
       "tags": []
     },
@@ -6975,14 +7012,14 @@
   },
   {
     "source": "lumine-code/navigation-panel",
-    "resolvedSha": "942ef3c4356f9c23294ff7e89e7bce1de64f8e5a",
+    "resolvedSha": "ed78fccb8ec0c6f9bf3ad44f9fa354cac7de5eb3",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "942ef3c4356f9c23294ff7e89e7bce1de64f8e5a",
+      "headSha": "ed78fccb8ec0c6f9bf3ad44f9fa354cac7de5eb3",
       "latestStable": null,
       "tags": []
     },
