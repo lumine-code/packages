@@ -1321,14 +1321,14 @@
   },
   {
     "source": "lumine-code/folder-sync",
-    "resolvedSha": "ab8369ab63cc250c0a232d8304f729ee524a27b8",
+    "resolvedSha": "8b09c6092bdba105191a84ae7b6e9e94ba8d8485",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "ab8369ab63cc250c0a232d8304f729ee524a27b8",
+      "headSha": "8b09c6092bdba105191a84ae7b6e9e94ba8d8485",
       "latestStable": null,
       "tags": []
     },
@@ -3535,14 +3535,14 @@
   },
   {
     "source": "lumine-code/jupyter-repl",
-    "resolvedSha": "cc4df11bb2468e2246563d17e8cbc3ce134c23cd",
+    "resolvedSha": "ca1e740eb1ab06710fd71d1203f35c3adda52480",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "cc4df11bb2468e2246563d17e8cbc3ce134c23cd",
+      "headSha": "ca1e740eb1ab06710fd71d1203f35c3adda52480",
       "latestStable": null,
       "tags": []
     },
