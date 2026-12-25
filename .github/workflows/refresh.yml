@@ -18,6 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # A queued refresh can start after master has advanced past its event.
+          ref: refs/heads/master
       - uses: actions/setup-node@v7
         with:
           node-version: 24
