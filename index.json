@@ -1603,14 +1603,14 @@
   },
   {
     "source": "lumine-code/git-panel",
-    "resolvedSha": "9911cc3c0e94dadd22aadb272a649bfd20ef8099",
+    "resolvedSha": "e8669606a016c0ca372f3bded7939936c61d3573",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "9911cc3c0e94dadd22aadb272a649bfd20ef8099",
+      "headSha": "e8669606a016c0ca372f3bded7939936c61d3573",
       "latestStable": null,
       "tags": []
     },
@@ -1640,14 +1640,14 @@
   },
   {
     "source": "lumine-code/github-panel",
-    "resolvedSha": "910ddb9921f81d09380329148e3bcefe211ef491",
+    "resolvedSha": "5612b29ef83f8d1279c94406c5097c7d397fcbcc",
     "selectedRef": {
       "type": "default",
       "value": "master"
     },
     "refs": {
       "defaultBranch": "master",
-      "headSha": "910ddb9921f81d09380329148e3bcefe211ef491",
+      "headSha": "5612b29ef83f8d1279c94406c5097c7d397fcbcc",
       "latestStable": null,
       "tags": []
     },
